@@ -341,7 +341,7 @@ It showcases experience with **Python, supervised learning, time-series forecast
 
 ## 👨‍💻 Author
 
-**Adnan Hai**  
+**Adnan Sami**  
 B.Tech — Artificial Intelligence & Data Science
 
 **Focus Areas:** Artificial Intelligence • Machine Learning • Data Analytics • Predictive Analytics • Generative AI
